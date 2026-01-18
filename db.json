@@ -1,3 +1,13 @@
 {
-  "servidores": []
+  "servidores": [
+    {
+      "id": "91f9",
+      "nombre": "Server0102",
+      "cpu": 9,
+      "ram": 4,
+      "almacenamiento": "SSD",
+      "presupuesto": 695,
+      "fecha": "2026-01-18"
+    }
+  ]
 }
